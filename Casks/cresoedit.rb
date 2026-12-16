@@ -1,6 +1,6 @@
 cask "cresoedit" do
-  version "3.2.0"
-  sha256 "ed0dbdc3cc161f96886fc69b83889f47e24124f0544d3435d58f841c52bc9081"
+  version "3.3.0"
+  sha256 "4195aa574cab6683d990d62d91b14d5c893cac0bd78e377012c4dbc36e50294e"
 
   url "https://github.com/cresohq/cresoedit/releases/download/v#{version}/CresoEdit-v#{version}-macOS-arm64.zip"
   name "CresoEdit"
