@@ -10,7 +10,7 @@ The cask downloads the signed app from [GitHub Releases](https://github.com/cres
 
 ## cresocli
 
-[`cresocli`](https://github.com/cresohq/cresoedit/blob/main/docs/user/cli.md) (Beta) chats with your coding agents in the terminal, without the app. It runs on Apple Silicon Macs with macOS 13 or later and on Linux.
+[`cresocli`](https://github.com/cresohq/cresoedit/blob/main/docs/user/cli.md) chats with your coding agents in the terminal, without the app. It runs on Apple Silicon Macs with macOS 13 or later and on Linux.
 
 ```sh
 brew install cresohq/tap/cresocli
