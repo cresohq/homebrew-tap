@@ -3,13 +3,13 @@
 class Cresocli < Formula
   desc "Chat with coding agents in the terminal"
   homepage "https://github.com/cresohq/cresoedit"
-  version "5.0.0"
+  version "5.1.0"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/cresohq/cresoedit/releases/download/v5.0.0/cresocli-5.0.0-macos-arm64.tar.gz"
-      sha256 "d09e42761b26a0a07e551c17e36a5245db43c39896cbf461b4aec7de9663e8e8"
+      url "https://github.com/cresohq/cresoedit/releases/download/v5.1.0/cresocli-5.1.0-macos-arm64.tar.gz"
+      sha256 "718a3d120f06bac8488b46d4a833de16145e2693a7cfbeaa8a63de45e4567d74"
     end
     depends_on arch: :arm64
     depends_on macos: :ventura
@@ -17,12 +17,12 @@ class Cresocli < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/cresohq/cresoedit/releases/download/v5.0.0/cresocli-5.0.0-linux-x86_64.tar.gz"
-      sha256 "9edd7e5005d1b08a6f3357a12eaf76e3ebfede2e3cd47e6bfcd1307ea347f66d"
+      url "https://github.com/cresohq/cresoedit/releases/download/v5.1.0/cresocli-5.1.0-linux-x86_64.tar.gz"
+      sha256 "b4dc18e7ae55347452e4c3b85a7a6cf52a167b44549f60ccfd5a0090d0fe20c9"
     end
     on_arm do
-      url "https://github.com/cresohq/cresoedit/releases/download/v5.0.0/cresocli-5.0.0-linux-aarch64.tar.gz"
-      sha256 "cdabf56e726f82426ec478d2254d5ae91cc016b2c5cbcfb7b82c2bc97b44fae0"
+      url "https://github.com/cresohq/cresoedit/releases/download/v5.1.0/cresocli-5.1.0-linux-aarch64.tar.gz"
+      sha256 "8f73c18fd0ca2c5dd9473140fbe159e8ba5b25dd7b8b888ef98f48c83e527055"
     end
   end
 
